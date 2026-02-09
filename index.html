@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>💖 Dear Kutty Ponnu 💖</h1>
+
+        <p class="letter">
+            Hey my cute Kutty Ponnu 🥰<br><br>
+            You make my days brighter and my heart happier.
+            Every smile of yours feels like a little celebration 🎉
+            I don’t need anything fancy… just you, always 💕
+        </p>
+
+        <div class="gallery">
+            <img src="assets/photos/IMG-20250518-WA0001.jpg" onclick="openImage(this)">
+            <img src="assets/photos/IMG-20250724-WA0006.jpg" onclick="openImage(this)">
+            <img src="assets/photos/IMG-20260112-WA0007.jpg" onclick="openImage(this)">
+        </div>
+
+        <div class="bg-blinks">
+            <img src="assets/photos/IMG-20250518-WA0001.jpg">
+            <img src="assets/photos/IMG-20250724-WA0006.jpg">
+            <img src="assets/photos/IMG-20260112-WA0007.jpg">
+            <img src="assets/photos/IMG-20250518-WA0001.jpg">
+            <img src="assets/photos/IMG-20250724-WA0006.jpg">
+        </div>
+
+        <div id="imgModal" class="img-modal" onclick="closeImage()">
+            <span class="close">×</span>
+            <img id="modalImg">
+        </div>
+
+        <a href="proposal.html" class="next-btn">Next 💌</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
