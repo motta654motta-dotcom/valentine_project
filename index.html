@@ -21,22 +21,32 @@
 
         <div class="gallery">
             <img src="assets/photos/IMG-20250518-WA0001.jpg" onclick="openImage(this)">
-            <img src="assets/photos/IMG-20250724-WA0006.jpg" onclick="openImage(this)">
+            <video class="center-video" src="assets/video/VID-20250401-WA0000.mp4" muted loop playsinline
+                onmouseover="playVideoWithMusic(this)" onmouseout="pauseVideoWithMusic(this)"
+                onclick="toggleVideoWithMusic(this)">
+            </video>
             <img src="assets/photos/IMG-20260112-WA0007.jpg" onclick="openImage(this)">
         </div>
 
         <div class="bg-blinks">
             <img src="assets/photos/IMG-20250518-WA0001.jpg">
-            <img src="assets/photos/IMG-20250724-WA0006.jpg">
             <img src="assets/photos/IMG-20260112-WA0007.jpg">
-            <img src="assets/photos/IMG-20250518-WA0001.jpg">
-            <img src="assets/photos/IMG-20250724-WA0006.jpg">
+            <img src="assets/photos/IMG-20251229-WA0001.jpg">
+            <img src="assets/photos/IMG-20251229-WA0003.jpg">
+            <img src="assets/photos/IMG-20251230-WA0000.jpg">
+            <img src="assets/photos/IMG-20251230-WA0001.jpg">
+            <img src="assets/photos/IMG-20260112-WA0011.jpg">
+            <img src="assets/photos/IMG-20260112-WA0005.jpg">
+            <img src="assets/photos/IMG-20260112-WA0010.jpg">
+            <img src="assets/photos/IMG-20250315-WA0000.jpg">
         </div>
 
         <div id="imgModal" class="img-modal" onclick="closeImage()">
             <span class="close">×</span>
             <img id="modalImg">
         </div>
+
+        <audio id="bgMusic" src="assets/music/samaudio.mp3"></audio>
 
         <a href="proposal.html" class="next-btn">Next 💌</a>
     </div>
