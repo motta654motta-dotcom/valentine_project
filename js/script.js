@@ -94,7 +94,56 @@ function blinkRandomImage() {
     }, 1800);
 }
 
-setInterval(blinkRandomImage, 1200);
+setInterval(blinkRandomImage, 1900);
+
+
+const music = document.getElementById("bgMusic");
+
+// Restore music state when page loads
+window.addEventListener("load", () => {
+    const musicTime = sessionStorage.getItem("musicTime");
+    const isPlaying = sessionStorage.getItem("musicPlaying");
+
+    if (musicTime) music.currentTime = musicTime;
+    if (isPlaying === "true") music.play();
+});
+
+// Play video + music (desktop hover)
+function playVideoWithMusic(video) {
+    video.muted = true; // FORCE mute
+    video.play();
+
+    if (music.paused) {
+        music.play();
+        sessionStorage.setItem("musicPlaying", "true");
+    }
+}
+
+// Pause on hover out
+function pauseVideoWithMusic(video) {
+    video.pause();
+}
+
+// Mobile tap toggle
+function toggleVideoWithMusic(video) {
+    if (video.paused) {
+        video.muted = true; // FORCE mute
+        video.play();
+        music.play();
+        sessionStorage.setItem("musicPlaying", "true");
+    } else {
+        video.pause();
+        music.pause();
+        sessionStorage.setItem("musicPlaying", "false");
+    }
+}
+
+// Save music state before page change
+function keepMusicPlaying() {
+    sessionStorage.setItem("musicTime", music.currentTime);
+    sessionStorage.setItem("musicPlaying", "true");
+}
+
 
 
 
